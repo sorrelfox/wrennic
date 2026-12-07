@@ -1,2 +1,2 @@
 # wrennic
-This is a future project. Currently, it is in the final stages of development.
+This is a future project. Currently, it is in the initial stage of development.
